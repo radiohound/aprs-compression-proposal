@@ -1,0 +1,6 @@
+# dev.2 literal path exceptions and address rejections
+N0CALL>APLRG1,WIDE2*2:>test
+N0CALL>APLRG1,N0ABC-10**:>test
+N0CALL*>APLRG1:>test
+N0CALL>TEST*:>test
+N0CALL>APLWS2,WIDE1-2:>test
